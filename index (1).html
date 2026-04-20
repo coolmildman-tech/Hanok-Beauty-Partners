@@ -1,0 +1,1789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hanok Beauty Partners — Your Manufacturing Partner in Korea</title>
+<meta name="description" content="We handle everything between you and Korea's top cosmetics manufacturers. From formula to finished product, one partner on the ground in Seoul." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #f4eee4;
+    --cream-2: #ebe3d4;
+    --bone: #faf6ee;
+    --ink: #1a1613;
+    --ink-soft: #3a322c;
+    --muted: #6b5f54;
+    --line: #d9cfbd;
+    --terracotta: #b5562c;
+    --terracotta-deep: #8f3f1e;
+    --moss: #4a5240;
+    --shadow: 0 1px 2px rgba(26, 22, 19, 0.04), 0 8px 24px rgba(26, 22, 19, 0.06);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: "Inter Tight", -apple-system, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  /* Grain texture overlay */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.4;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.08 0 0 0 0 0.06 0 0 0 0.08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .display {
+    font-family: "Fraunces", serif;
+    font-optical-sizing: auto;
+    font-variation-settings: "opsz" 144, "SOFT" 50;
+    letter-spacing: -0.02em;
+    line-height: 1.02;
+    font-weight: 400;
+  }
+
+  .italic-accent {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--terracotta);
+  }
+
+  .container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 32px;
+    position: relative;
+    z-index: 2;
+  }
+
+  /* ============ NAV ============ */
+  nav {
+    position: sticky;
+    top: 0;
+    background: var(--cream);
+    border-bottom: 1px solid var(--line);
+    z-index: 100;
+    padding: 18px 0;
+  }
+
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .logo {
+    font-family: "Fraunces", serif;
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .logo-mark {
+    width: 26px;
+    height: 26px;
+    border: 1.5px solid var(--ink);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 600;
+    font-family: "Inter Tight", sans-serif;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 36px;
+    list-style: none;
+    font-size: 14px;
+    color: var(--ink-soft);
+  }
+
+  .nav-links a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--terracotta); }
+
+  .nav-cta {
+    padding: 10px 22px;
+    background: var(--ink);
+    color: var(--bone);
+    text-decoration: none;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.2s;
+  }
+
+  .nav-cta:hover { background: var(--terracotta-deep); }
+
+  @media (max-width: 780px) {
+    .nav-links { display: none; }
+  }
+
+  /* ============ HERO ============ */
+  .hero {
+    padding: 80px 0 100px;
+    position: relative;
+  }
+
+  .hero-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 40px;
+  }
+
+  .hero-meta .dot {
+    width: 6px;
+    height: 6px;
+    background: var(--terracotta);
+    border-radius: 50%;
+  }
+
+  .hero h1 {
+    font-size: clamp(48px, 8vw, 104px);
+    max-width: 14ch;
+    margin-bottom: 40px;
+  }
+
+  .hero-sub {
+    font-size: 20px;
+    color: var(--ink-soft);
+    max-width: 52ch;
+    margin-bottom: 48px;
+    line-height: 1.5;
+  }
+
+  .hero-ctas {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 72px;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 32px;
+    background: var(--ink);
+    color: var(--bone);
+    text-decoration: none;
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: transform 0.2s, background 0.2s;
+  }
+
+  .btn-primary:hover {
+    background: var(--terracotta-deep);
+    transform: translateY(-1px);
+  }
+
+  .btn-primary::after {
+    content: "→";
+    transition: transform 0.2s;
+  }
+
+  .btn-primary:hover::after { transform: translateX(4px); }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 28px;
+    background: transparent;
+    color: var(--ink);
+    text-decoration: none;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    font-size: 15px;
+    font-weight: 500;
+    transition: border-color 0.2s;
+  }
+
+  .btn-secondary:hover { border-color: var(--ink); }
+
+  .hero-trust {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+    padding-top: 40px;
+    border-top: 1px solid var(--line);
+  }
+
+  .trust-item .num {
+    font-family: "Fraunces", serif;
+    font-size: 40px;
+    font-weight: 300;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+
+  .trust-item .num .italic-accent {
+    font-size: 32px;
+  }
+
+  .trust-item .label {
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+  }
+
+  @media (max-width: 780px) {
+    .hero-trust { grid-template-columns: 1fr; gap: 28px; }
+  }
+
+  /* Decorative element */
+  .hero-ornament {
+    position: absolute;
+    top: 100px;
+    right: 32px;
+    width: 280px;
+    height: 280px;
+    pointer-events: none;
+    opacity: 0.9;
+  }
+
+  @media (max-width: 1100px) {
+    .hero-ornament { display: none; }
+  }
+
+  /* ============ PROBLEM ============ */
+  .problem {
+    padding: 120px 0;
+    background: var(--bone);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .section-label {
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    margin-bottom: 32px;
+    font-weight: 500;
+  }
+
+  .problem h2 {
+    font-size: clamp(40px, 5.5vw, 72px);
+    max-width: 18ch;
+    margin-bottom: 80px;
+  }
+
+  .problem-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 48px 80px;
+  }
+
+  .problem-item {
+    border-top: 1px solid var(--line);
+    padding-top: 24px;
+  }
+
+  .problem-item .num {
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-size: 15px;
+    color: var(--terracotta);
+    margin-bottom: 12px;
+  }
+
+  .problem-item h3 {
+    font-family: "Fraunces", serif;
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+  }
+
+  .problem-item p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  @media (max-width: 780px) {
+    .problem-grid { grid-template-columns: 1fr; gap: 40px; }
+  }
+
+  /* ============ SOLUTION ============ */
+  .solution {
+    padding: 120px 0;
+  }
+
+  .solution-head {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 80px;
+    margin-bottom: 80px;
+    align-items: end;
+  }
+
+  .solution-head h2 {
+    font-size: clamp(40px, 5.5vw, 72px);
+  }
+
+  .solution-head p {
+    color: var(--ink-soft);
+    font-size: 19px;
+    line-height: 1.5;
+  }
+
+  @media (max-width: 900px) {
+    .solution-head { grid-template-columns: 1fr; gap: 32px; }
+  }
+
+  .solution-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+
+  .solution-card {
+    background: var(--bone);
+    border: 1px solid var(--line);
+    padding: 40px 36px;
+    border-radius: 6px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .solution-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+  }
+
+  .solution-card .card-num {
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--terracotta);
+    letter-spacing: 0.1em;
+    margin-bottom: 40px;
+    display: block;
+  }
+
+  .solution-card h3 {
+    font-family: "Fraunces", serif;
+    font-size: 26px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+
+  .solution-card p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  @media (max-width: 900px) {
+    .solution-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ============ PROCESS ============ */
+  .process {
+    padding: 120px 0;
+    background: var(--ink);
+    color: var(--bone);
+  }
+
+  .process .section-label {
+    color: var(--terracotta);
+    opacity: 0.9;
+  }
+
+  .process h2 {
+    font-size: clamp(40px, 5.5vw, 72px);
+    max-width: 20ch;
+    margin-bottom: 80px;
+    color: var(--bone);
+  }
+
+  .process-steps {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .process-step {
+    display: grid;
+    grid-template-columns: 100px 200px 1fr;
+    gap: 40px;
+    padding: 36px 0;
+    border-top: 1px solid rgba(250, 246, 238, 0.12);
+    align-items: start;
+  }
+
+  .process-step:last-child {
+    border-bottom: 1px solid rgba(250, 246, 238, 0.12);
+  }
+
+  .step-num {
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 48px;
+    color: var(--terracotta);
+    line-height: 1;
+  }
+
+  .step-time {
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(250, 246, 238, 0.55);
+    padding-top: 12px;
+  }
+
+  .step-body h3 {
+    font-family: "Fraunces", serif;
+    font-size: 26px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    margin-bottom: 10px;
+  }
+
+  .step-body p {
+    color: rgba(250, 246, 238, 0.7);
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 60ch;
+  }
+
+  @media (max-width: 780px) {
+    .process-step {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .step-time { padding-top: 0; }
+  }
+
+  /* ============ CASES ============ */
+  .cases {
+    padding: 120px 0;
+  }
+
+  .cases-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 64px;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+
+  .cases-head h2 {
+    font-size: clamp(40px, 5.5vw, 72px);
+    max-width: 16ch;
+  }
+
+  .cases-head p {
+    color: var(--muted);
+    max-width: 40ch;
+    font-size: 16px;
+  }
+
+  .cases-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+
+  .case-card {
+    background: var(--bone);
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    transition: transform 0.3s;
+  }
+
+  .case-card:hover { transform: translateY(-4px); }
+
+  .case-image {
+    height: 260px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .case-body {
+    padding: 32px;
+  }
+
+  .case-tag {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    margin-bottom: 16px;
+    display: block;
+    font-weight: 500;
+  }
+
+  .case-card h3 {
+    font-family: "Fraunces", serif;
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 12px;
+    line-height: 1.3;
+  }
+
+  .case-card .outcome {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .case-quote {
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-size: 15px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+  }
+
+  .case-quote::before {
+    content: "“";
+    font-size: 32px;
+    color: var(--terracotta);
+    line-height: 0;
+    vertical-align: -8px;
+    margin-right: 4px;
+  }
+
+  .case-attr {
+    font-family: "Inter Tight", sans-serif;
+    font-style: normal;
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 12px;
+    display: block;
+    letter-spacing: 0.02em;
+  }
+
+  @media (max-width: 900px) {
+    .cases-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ============ ABOUT ============ */
+  .about {
+    padding: 120px 0;
+    background: var(--cream-2);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .about-inner {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .about-portrait {
+    aspect-ratio: 4/5;
+    border-radius: 6px;
+    position: relative;
+    overflow: hidden;
+    background: var(--cream);
+    border: 1px solid var(--line);
+  }
+
+  .about h2 {
+    font-size: clamp(36px, 5vw, 60px);
+    margin-bottom: 32px;
+  }
+
+  .about p {
+    color: var(--ink-soft);
+    font-size: 18px;
+    line-height: 1.65;
+    margin-bottom: 24px;
+  }
+
+  .about .signature {
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-size: 22px;
+    margin-top: 32px;
+    color: var(--ink);
+  }
+
+  .about-credentials {
+    display: flex;
+    gap: 32px;
+    margin-top: 40px;
+    padding-top: 32px;
+    border-top: 1px solid var(--line);
+    flex-wrap: wrap;
+  }
+
+  .cred-item {
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+  }
+
+  .cred-item strong {
+    color: var(--ink);
+    font-weight: 500;
+    display: block;
+    font-size: 14px;
+    margin-bottom: 4px;
+  }
+
+  @media (max-width: 900px) {
+    .about-inner { grid-template-columns: 1fr; gap: 48px; }
+  }
+
+  /* ============ FAQ ============ */
+  .faq {
+    padding: 120px 0;
+  }
+
+  .faq-head {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 80px;
+    margin-bottom: 64px;
+    align-items: start;
+  }
+
+  .faq-head h2 {
+    font-size: clamp(40px, 5.5vw, 72px);
+  }
+
+  .faq-head p {
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.6;
+    padding-top: 16px;
+  }
+
+  @media (max-width: 900px) {
+    .faq-head { grid-template-columns: 1fr; gap: 24px; }
+  }
+
+  .faq-list {
+    border-top: 1px solid var(--line);
+  }
+
+  .faq-item {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .faq-q {
+    width: 100%;
+    background: none;
+    border: none;
+    text-align: left;
+    padding: 28px 0;
+    font-family: "Fraunces", serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--ink);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+    transition: color 0.2s;
+  }
+
+  .faq-q:hover { color: var(--terracotta); }
+
+  .faq-q .icon {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 24px;
+    font-weight: 300;
+    color: var(--terracotta);
+    transition: transform 0.3s;
+    flex-shrink: 0;
+  }
+
+  .faq-item.open .faq-q .icon { transform: rotate(45deg); }
+
+  .faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+  }
+
+  .faq-item.open .faq-a { max-height: 400px; }
+
+  .faq-a-inner {
+    padding: 0 0 28px;
+    color: var(--ink-soft);
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 70ch;
+  }
+
+  /* ============ BRIEF FORM ============ */
+  .brief {
+    padding: 140px 0 120px;
+    background: var(--ink);
+    color: var(--bone);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .brief::before {
+    content: "";
+    position: absolute;
+    top: -300px;
+    right: -200px;
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(circle, rgba(181, 86, 44, 0.18) 0%, transparent 60%);
+    pointer-events: none;
+  }
+
+  .brief::after {
+    content: "";
+    position: absolute;
+    bottom: -400px;
+    left: -200px;
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, rgba(181, 86, 44, 0.10) 0%, transparent 65%);
+    pointer-events: none;
+  }
+
+  .brief .container { position: relative; z-index: 2; }
+
+  .brief .section-label {
+    color: var(--terracotta);
+  }
+
+  .brief-head {
+    max-width: 680px;
+    margin: 0 auto 64px;
+    text-align: center;
+  }
+
+  .brief-head h2 {
+    font-size: clamp(44px, 6.5vw, 84px);
+    margin-bottom: 28px;
+    color: var(--bone);
+  }
+
+  .brief-intro {
+    color: rgba(250, 246, 238, 0.72);
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 58ch;
+    margin: 0 auto;
+  }
+
+  .brief-form {
+    max-width: 820px;
+    margin: 0 auto;
+    background: rgba(250, 246, 238, 0.03);
+    border: 1px solid rgba(250, 246, 238, 0.12);
+    border-radius: 8px;
+    padding: 48px;
+    backdrop-filter: blur(8px);
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px 32px;
+  }
+
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .field-full {
+    grid-column: 1 / -1;
+  }
+
+  .field label {
+    font-size: 13px;
+    color: rgba(250, 246, 238, 0.85);
+    letter-spacing: 0.02em;
+    font-weight: 500;
+  }
+
+  .req {
+    color: var(--terracotta);
+    margin-left: 2px;
+  }
+
+  .opt {
+    color: rgba(250, 246, 238, 0.45);
+    font-weight: 400;
+    font-style: italic;
+    font-size: 12px;
+    margin-left: 4px;
+  }
+
+  .field input,
+  .field select,
+  .field textarea {
+    background: rgba(250, 246, 238, 0.06);
+    border: 1px solid rgba(250, 246, 238, 0.18);
+    border-radius: 4px;
+    padding: 14px 16px;
+    color: var(--bone);
+    font-family: "Inter Tight", sans-serif;
+    font-size: 15px;
+    transition: border-color 0.2s, background 0.2s;
+    width: 100%;
+  }
+
+  .field textarea {
+    resize: vertical;
+    line-height: 1.55;
+    min-height: 140px;
+    font-family: "Inter Tight", sans-serif;
+  }
+
+  .field input::placeholder,
+  .field textarea::placeholder {
+    color: rgba(250, 246, 238, 0.35);
+  }
+
+  .field input:focus,
+  .field select:focus,
+  .field textarea:focus {
+    outline: none;
+    border-color: var(--terracotta);
+    background: rgba(250, 246, 238, 0.09);
+  }
+
+  .field select {
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23b5562c' stroke-width='1.5' d='M2 4 L6 8 L10 4'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    background-size: 12px;
+    padding-right: 40px;
+    cursor: pointer;
+  }
+
+  .field select option {
+    background: var(--ink);
+    color: var(--bone);
+  }
+
+  .field input.error,
+  .field select.error,
+  .field textarea.error {
+    border-color: #d66a4a;
+    background: rgba(214, 106, 74, 0.08);
+  }
+
+  .char-hint {
+    font-size: 12px;
+    color: rgba(250, 246, 238, 0.45);
+    font-style: italic;
+    margin-top: 4px;
+  }
+
+  .form-footer {
+    margin-top: 40px;
+    padding-top: 32px;
+    border-top: 1px solid rgba(250, 246, 238, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+
+  .privacy-note {
+    font-size: 13px;
+    color: rgba(250, 246, 238, 0.55);
+    line-height: 1.55;
+    max-width: 48ch;
+  }
+
+  .btn-submit {
+    background: var(--terracotta);
+    color: var(--bone);
+    border: none;
+    padding: 18px 36px;
+    border-radius: 999px;
+    font-family: "Inter Tight", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    letter-spacing: 0.01em;
+    transition: background 0.2s, transform 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    white-space: nowrap;
+  }
+
+  .btn-submit::after {
+    content: "→";
+    transition: transform 0.2s;
+  }
+
+  .btn-submit:hover {
+    background: var(--bone);
+    color: var(--ink);
+    transform: translateY(-1px);
+  }
+
+  .btn-submit:hover::after { transform: translateX(4px); }
+
+  .btn-submit:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+  }
+
+  /* Success state */
+  .brief-success {
+    display: none;
+    max-width: 620px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 48px 24px;
+    animation: fadeUp 0.7s ease-out;
+  }
+
+  .brief-success.visible { display: block; }
+
+  .success-mark {
+    margin: 0 auto 32px;
+    width: 80px;
+    height: 80px;
+  }
+
+  .brief-success h3 {
+    font-size: clamp(32px, 4.5vw, 52px);
+    margin-bottom: 24px;
+    color: var(--bone);
+    line-height: 1.1;
+  }
+
+  .brief-success p {
+    color: rgba(250, 246, 238, 0.75);
+    font-size: 17px;
+    line-height: 1.65;
+    margin-bottom: 16px;
+  }
+
+  .success-aside {
+    margin-top: 32px;
+    font-size: 14px;
+    color: rgba(250, 246, 238, 0.5);
+  }
+
+  .success-aside a {
+    color: var(--bone);
+    text-decoration: underline;
+    text-decoration-color: rgba(250, 246, 238, 0.3);
+    text-underline-offset: 4px;
+  }
+
+  @media (max-width: 780px) {
+    .brief { padding: 100px 0; }
+    .brief-form { padding: 32px 24px; }
+    .form-grid { grid-template-columns: 1fr; gap: 24px; }
+    .form-footer {
+      flex-direction: column;
+      align-items: stretch;
+      text-align: left;
+    }
+    .btn-submit { justify-content: center; }
+  }
+
+  /* ============ FOOTER ============ */
+  footer {
+    padding: 60px 0 40px;
+    background: var(--cream);
+    border-top: 1px solid var(--line);
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  .footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+  }
+
+  .footer-links a {
+    color: var(--muted);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: var(--ink); }
+
+  /* ============ ANIMATIONS ============ */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero h1,
+  .hero-sub,
+  .hero-ctas,
+  .hero-trust {
+    animation: fadeUp 0.9s ease-out backwards;
+  }
+  .hero-sub { animation-delay: 0.15s; }
+  .hero-ctas { animation-delay: 0.3s; }
+  .hero-trust { animation-delay: 0.45s; }
+
+  /* Reveal on scroll */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="container nav-inner">
+    <a href="#" class="logo">
+      <span class="logo-mark">H</span>
+      Hanok Beauty Partners
+    </a>
+    <ul class="nav-links">
+      <li><a href="#approach">Approach</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a href="#brief" class="nav-cta">Submit a Brief</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-meta">
+      <span class="dot"></span>
+      <span>Seoul, Korea</span>
+      <span style="opacity: 0.4;">/</span>
+      <span>Serving founders in 12+ countries</span>
+    </div>
+
+    <h1 class="display">
+      Your beauty brand, <span class="italic-accent">made in Korea</span> — without the language barrier.
+    </h1>
+
+    <p class="hero-sub">
+      We handle everything between you and Korea's top cosmetics manufacturers. Formula to finished product, one partner on the ground in Seoul.
+    </p>
+
+    <div class="hero-ctas">
+      <a href="#brief" class="btn-primary">Submit your project brief</a>
+      <a href="#process" class="btn-secondary">See how it works</a>
+    </div>
+
+    <div class="hero-trust">
+      <div class="trust-item">
+        <div class="num">20<span class="italic-accent">+</span></div>
+        <div class="label">Vetted Korean manufacturers</div>
+      </div>
+      <div class="trust-item">
+        <div class="num">12<span class="italic-accent">+</span></div>
+        <div class="label">Countries served</div>
+      </div>
+      <div class="trust-item">
+        <div class="num">100<span class="italic-accent">%</span></div>
+        <div class="label">Dedicated project leads</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Decorative ornament -->
+  <svg class="hero-ornament" viewBox="0 0 280 280" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#b5562c" stop-opacity="0.15"/>
+        <stop offset="100%" stop-color="#b5562c" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <circle cx="140" cy="140" r="138" fill="none" stroke="#d9cfbd" stroke-width="1"/>
+    <circle cx="140" cy="140" r="110" fill="none" stroke="#d9cfbd" stroke-width="1"/>
+    <circle cx="140" cy="140" r="82" fill="url(#og)"/>
+    <text x="140" y="145" text-anchor="middle" font-family="Fraunces, serif" font-size="14" font-style="italic" fill="#6b5f54" letter-spacing="3">EST. SEOUL</text>
+    <g stroke="#b5562c" stroke-width="1" fill="none">
+      <line x1="140" y1="10" x2="140" y2="30"/>
+      <line x1="140" y1="250" x2="140" y2="270"/>
+      <line x1="10" y1="140" x2="30" y2="140"/>
+      <line x1="250" y1="140" x2="270" y2="140"/>
+    </g>
+  </svg>
+</section>
+
+<!-- PROBLEM -->
+<section class="problem">
+  <div class="container">
+    <div class="section-label reveal">The Reality</div>
+    <h2 class="display reveal">Sourcing from Korea shouldn't be <span class="italic-accent">this hard.</span></h2>
+
+    <div class="problem-grid">
+      <div class="problem-item reveal">
+        <div class="num">i.</div>
+        <h3>Factories don't reply — or reply in broken English.</h3>
+        <p>You send a detailed brief. Silence for three weeks. Then a two-line reply that answers none of your questions. Costly misunderstandings stack up before a sample is even made.</p>
+      </div>
+      <div class="problem-item reveal">
+        <div class="num">ii.</div>
+        <h3>MOQs feel impossible.</h3>
+        <p>"Minimum 10,000 units." The project dies before it starts. You don't know which factories flex on volume, or how to structure a brief that earns their attention.</p>
+      </div>
+      <div class="problem-item reveal">
+        <div class="num">iii.</div>
+        <h3>You can't tell who's the right fit.</h3>
+        <p>There are hundreds of Korean manufacturers. Some are gold. Some will burn you. Without inside knowledge, you're gambling with your brand and your launch.</p>
+      </div>
+      <div class="problem-item reveal">
+        <div class="num">iv.</div>
+        <h3>Once production starts, you're in the dark.</h3>
+        <p>Timelines slip. Updates stop. You're wiring money across the world and just hoping the right product shows up at your door.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="solution" id="approach">
+  <div class="container">
+    <div class="section-label reveal">The Way Through</div>
+    <div class="solution-head">
+      <h2 class="display reveal">One partner. <span class="italic-accent">Zero friction.</span></h2>
+      <p class="reveal">We're your team on the ground in Korea — negotiating, coordinating, and protecting your project from first brief to final shipment. Every decision, translated with precision. Every factory, chosen for your product.</p>
+    </div>
+
+    <div class="solution-grid">
+      <div class="solution-card reveal">
+        <span class="card-num">— 01</span>
+        <h3>Direct factory access, no middleman chain.</h3>
+        <p>We work directly with 20+ vetted Korean manufacturers across skincare, color, suncare, and specialty categories. You get the right factory for your product — not whoever paid for placement.</p>
+      </div>
+      <div class="solution-card reveal">
+        <span class="card-num">— 02</span>
+        <h3>Your voice, in fluent Korean.</h3>
+        <p>Every brief, every revision, every negotiation — translated with context, not just words. Fewer misunderstandings. Faster decisions. Nothing lost between your vision and the formulator's bench.</p>
+      </div>
+      <div class="solution-card reveal">
+        <span class="card-num">— 03</span>
+        <h3>One lead, start to shipment.</h3>
+        <p>A single dedicated project manager from first call to final delivery. No account handoffs, no repeating yourself, no lost context. You always know who to call.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="container">
+    <div class="section-label reveal">The Journey</div>
+    <h2 class="display reveal">A clear path from idea to <span class="italic-accent">shipment.</span></h2>
+
+    <div class="process-steps">
+      <div class="process-step reveal">
+        <div class="step-num">01</div>
+        <div class="step-time">Week 01</div>
+        <div class="step-body">
+          <h3>Discovery Call</h3>
+          <p>A 30-minute conversation to understand your brand, your market, your product vision, and your budget. You leave with a clear picture of what's feasible in Korea — and what isn't.</p>
+        </div>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">02</div>
+        <div class="step-time">Week 02 – 03</div>
+        <div class="step-body">
+          <h3>Factory Matching & Quote</h3>
+          <p>We match your brief to two or three best-fit factories, negotiate MOQs and pricing, and deliver a side-by-side comparison so you can choose with confidence — not confusion.</p>
+        </div>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">03</div>
+        <div class="step-time">Week 04 – 10</div>
+        <div class="step-body">
+          <h3>Sample Development</h3>
+          <p>We coordinate formula samples, packaging, and revisions. You review in your language; we handle every back-and-forth with the factory until the product feels like yours.</p>
+        </div>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">04</div>
+        <div class="step-time">Week 10 – 18</div>
+        <div class="step-body">
+          <h3>Production & Quality Control</h3>
+          <p>Once you approve, we oversee production, send real-time updates, and run pre-shipment quality checks on your behalf. You see what we see, as we see it.</p>
+        </div>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">05</div>
+        <div class="step-time">Week 18+</div>
+        <div class="step-body">
+          <h3>Shipment & Beyond</h3>
+          <p>Logistics coordination, export documentation, regulatory paperwork — handled. And when it's time for reorders, new SKUs, or scaling, we're still here.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section class="cases" id="work">
+  <div class="container">
+    <div class="cases-head">
+      <div>
+        <div class="section-label reveal">Selected Work</div>
+        <h2 class="display reveal">Real brands. <span class="italic-accent">Real products.</span></h2>
+      </div>
+      <p class="reveal">A glimpse at projects we've led from first call to finished shelf. Brand names withheld by client request.</p>
+    </div>
+
+    <div class="cases-grid">
+      <div class="case-card reveal">
+        <div class="case-image" style="background: linear-gradient(135deg, #e8dcc4 0%, #c9b890 100%); position: relative;">
+          <svg viewBox="0 0 400 260" style="width:100%; height:100%;" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="b1" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#f4eee4" stop-opacity="0.6"/>
+                <stop offset="100%" stop-color="#8f6d3f" stop-opacity="0.3"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="260" fill="url(#b1)"/>
+            <g transform="translate(200, 130)">
+              <rect x="-40" y="-70" width="80" height="140" rx="6" fill="#faf6ee" stroke="#8f6d3f" stroke-width="0.5" opacity="0.95"/>
+              <rect x="-30" y="-80" width="60" height="14" rx="3" fill="#3a322c"/>
+              <text x="0" y="5" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="11" fill="#8f3f1e">vegan serum</text>
+              <line x1="-25" y1="20" x2="25" y2="20" stroke="#8f6d3f" stroke-width="0.5" opacity="0.4"/>
+              <text x="0" y="50" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="7" fill="#6b5f54" letter-spacing="2">30ML / 1 FL OZ</text>
+            </g>
+          </svg>
+        </div>
+        <div class="case-body">
+          <span class="case-tag">Vegan Skincare · United States</span>
+          <h3>A boutique serum line, launched with MOQ under 3,000.</h3>
+          <p class="outcome">Matched a US-based founder with a specialty skincare factory open to low-volume partnerships. Two SKUs delivered in 14 weeks, fully vegan-certified.</p>
+          <div class="case-quote">
+            I would have given up on Korea without them. Every question answered, every deadline kept.
+            <span class="case-attr">— Founder, US skincare brand</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-card reveal">
+        <div class="case-image" style="background: linear-gradient(135deg, #e8d4c4 0%, #b57c6a 100%); position: relative;">
+          <svg viewBox="0 0 400 260" style="width:100%; height:100%;" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="b2" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#f4eee4" stop-opacity="0.5"/>
+                <stop offset="100%" stop-color="#7d3a2a" stop-opacity="0.3"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="260" fill="url(#b2)"/>
+            <g transform="translate(200, 130)">
+              <ellipse cx="0" cy="0" rx="55" ry="75" fill="#f4eee4" stroke="#7d3a2a" stroke-width="0.5" opacity="0.95"/>
+              <ellipse cx="0" cy="-55" rx="20" ry="8" fill="#3a322c"/>
+              <text x="0" y="0" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="14" fill="#8f3f1e">cushion</text>
+              <text x="0" y="18" text-anchor="middle" font-family="Fraunces, serif" font-size="9" fill="#6b5f54" letter-spacing="1">— 21 SHADES —</text>
+            </g>
+          </svg>
+        </div>
+        <div class="case-body">
+          <span class="case-tag">Color Cosmetics · Middle East</span>
+          <h3>Inclusive cushion range across 21 shades.</h3>
+          <p class="outcome">Partnered with a leading ODM for a Dubai-based brand. Custom shade development for MENA skin tones, halal-certified, delivered in 22 weeks.</p>
+          <div class="case-quote">
+            They understood what MENA customers wanted better than factories I'd tried to work with directly.
+            <span class="case-attr">— Founder, UAE beauty brand</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-card reveal">
+        <div class="case-image" style="background: linear-gradient(135deg, #d4dcc4 0%, #8a9870 100%); position: relative;">
+          <svg viewBox="0 0 400 260" style="width:100%; height:100%;" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="b3" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#f4eee4" stop-opacity="0.5"/>
+                <stop offset="100%" stop-color="#4a5240" stop-opacity="0.3"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="260" fill="url(#b3)"/>
+            <g transform="translate(200, 130)">
+              <rect x="-50" y="-60" width="100" height="120" rx="3" fill="#faf6ee" stroke="#4a5240" stroke-width="0.5" opacity="0.95"/>
+              <rect x="-50" y="-60" width="100" height="20" fill="#4a5240" opacity="0.8"/>
+              <text x="0" y="-45" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="7" fill="#f4eee4" letter-spacing="3">SPF 50+ PA++++</text>
+              <text x="0" y="-10" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="13" fill="#4a5240">mineral</text>
+              <text x="0" y="10" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="13" fill="#4a5240">sunscreen</text>
+              <line x1="-30" y1="25" x2="30" y2="25" stroke="#4a5240" stroke-width="0.4" opacity="0.4"/>
+              <text x="0" y="45" text-anchor="middle" font-family="Inter Tight, sans-serif" font-size="6" fill="#6b5f54" letter-spacing="1.5">REEF SAFE · 50ML</text>
+            </g>
+          </svg>
+        </div>
+        <div class="case-body">
+          <span class="case-tag">Suncare · Europe</span>
+          <h3>Reef-safe mineral SPF, CPNP-compliant from day one.</h3>
+          <p class="outcome">Walked a German founder through EU regulation, matched with a suncare specialist, handled Responsible Person setup. Launched on time in 18 weeks.</p>
+          <div class="case-quote">
+            The regulatory hand-holding alone was worth the partnership. Couldn't have done CPNP without them.
+            <span class="case-attr">— Founder, German suncare brand</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-inner">
+      <div class="about-portrait">
+        <svg viewBox="0 0 400 500" style="width:100%; height:100%;" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="pg" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#ebe3d4"/>
+              <stop offset="100%" stop-color="#c9b890"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="500" fill="url(#pg)"/>
+          <!-- Abstract portrait silhouette -->
+          <g transform="translate(200, 280)">
+            <ellipse cx="0" cy="-80" rx="70" ry="85" fill="#a68d66" opacity="0.7"/>
+            <path d="M -100 100 Q -100 20 0 20 Q 100 20 100 100 L 100 220 L -100 220 Z" fill="#a68d66" opacity="0.7"/>
+            <!-- Frame elements -->
+            <g stroke="#8f6d3f" stroke-width="0.8" fill="none" opacity="0.5">
+              <line x1="-150" y1="-200" x2="-150" y2="-170"/>
+              <line x1="-150" y1="-200" x2="-120" y2="-200"/>
+              <line x1="150" y1="-200" x2="150" y2="-170"/>
+              <line x1="150" y1="-200" x2="120" y2="-200"/>
+            </g>
+          </g>
+          <text x="200" y="460" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="16" fill="#6b5f54">— founder portrait —</text>
+        </svg>
+      </div>
+
+      <div>
+        <div class="section-label">The Founder</div>
+        <h2 class="display">You're not hiring a company. You're hiring <span class="italic-accent">a partner.</span></h2>
+
+        <p>Hi, I'm Jiwoo Park. I spent nine years inside Korea's cosmetics industry — three in R&D at a major ODM, six managing international accounts for brands you've probably used.</p>
+
+        <p>I started Hanok Beauty Partners because I kept meeting brilliant founders overseas with remarkable product ideas. And I kept watching them get stuck, overcharged, or ghosted by the very factories that should have been their launchpad.</p>
+
+        <p>My job is straightforward: make sure that doesn't happen to you.</p>
+
+        <p class="signature">— Jiwoo</p>
+
+        <div class="about-credentials">
+          <div class="cred-item">
+            <strong>9 Years</strong>
+            In Korean cosmetics
+          </div>
+          <div class="cred-item">
+            <strong>20+ Factories</strong>
+            Direct relationships
+          </div>
+          <div class="cred-item">
+            <strong>KR · EN · 日本語</strong>
+            Working languages
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="faq-head">
+      <div>
+        <div class="section-label reveal">Questions</div>
+        <h2 class="display reveal">Things founders <span class="italic-accent">always ask.</span></h2>
+      </div>
+      <p class="reveal">If your question isn't here, write us. We'll answer personally — no form letters, no runaround.</p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q">
+          Why a written brief instead of a call first?
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Two reasons. First, a written brief forces clarity — you'll articulate what you want before we ever speak, which makes every subsequent conversation sharper. Second, it respects everyone's time across time zones: we reply with specifics, not generic pitches. If a call makes sense after we've read your brief, we'll set one up.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          What's the minimum order quantity you can work with?
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">It depends on the category. For private-label skincare, we can match you with factories starting at 500–1,000 units. For custom ODM development, MOQs typically start at 3,000. We negotiate every project individually and will tell you upfront what's realistic for your vision.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          How do you charge for your services?
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">We use a transparent, two-part model: a flat project fee paid upfront, plus a percentage of production value. Project fees typically range from $1,500 to $5,000 depending on scope. Once you submit your brief, we'll reply with a tailored quote — no hidden markups, no factory kickbacks.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          How long does a typical project take, start to shipment?
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Private-label projects ship in 12–16 weeks. Custom ODM development, including formula creation and packaging tooling, runs 18–26 weeks. Regulatory timelines in your target market may add time — we plan for it from day one.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          Do you work with brand-new founders, or only established brands?
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Both. Some of our favorite projects have been first-time founders with a clear vision and realistic budget. What matters isn't how established you are — it's whether you've done the thinking to know what you want and who it's for.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          What product categories can you handle?
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Skincare (serums, creams, cleansers, masks), suncare, color cosmetics (lip, base, eye), haircare, and body care. We have strong specialty networks for vegan, halal, reef-safe, and clean-beauty formulations.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          How do I know the factory won't bypass you and contact me directly?
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Every factory we work with has signed a partnership agreement acknowledging our role and referral relationship. More practically: the reason our factories value us is because we bring them vetted, well-briefed projects. Bypassing us would end the pipeline.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          What about regulations in my country — US MoCRA, EU CPNP, NMPA, others?
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">We build regulatory strategy into every project. For EU, we coordinate Responsible Person setup and CPNP notification. For US, we guide MoCRA compliance. For China and ASEAN markets, we have trusted partners for registration. You'll never discover a regulatory blocker after production.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          Do I need to visit Korea for this to work?
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">No. The vast majority of our clients never visit. We share factory photos, live walkthrough videos, sample videos, and detailed production updates throughout. That said — if you want to come, we'll organize factory visits and make it worth the trip.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          How do payments work?
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Our fees are paid directly to us on a milestone schedule. Factory production costs are paid in two installments: 30–50% upfront to begin production, balance before shipment. All payments are invoiced formally; we accept wire, Wise, and most major methods.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          What happens if I'm not happy with the samples?
+          <span class="icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">You revise. Sample iteration is built into every project — typically 2–3 rounds included. If after good-faith iteration the factory can't deliver your vision, we switch factories. Your project doesn't move to production until you say yes.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT BRIEF FORM -->
+<section class="brief" id="brief">
+  <div class="container">
+    <div class="brief-head">
+      <div class="section-label">Start Here</div>
+      <h2 class="display">Tell us about your <span class="italic-accent">project.</span></h2>
+      <p class="brief-intro">Takes about five minutes. We read every brief personally and reply within two business days — with a tailored assessment, realistic timelines, and honest feedback on whether Korea is the right fit.</p>
+    </div>
+
+    <form class="brief-form" id="briefForm" novalidate>
+      <div class="form-grid">
+        <!-- Row 1: Name + Email -->
+        <div class="field">
+          <label for="name">Your name <span class="req">*</span></label>
+          <input type="text" id="name" name="name" required autocomplete="name" />
+        </div>
+
+        <div class="field">
+          <label for="email">Email <span class="req">*</span></label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+
+        <!-- Row 2: Country + Brand Name -->
+        <div class="field">
+          <label for="country">Country <span class="req">*</span></label>
+          <select id="country" name="country" required>
+            <option value="">Select your country</option>
+            <option>United States</option>
+            <option>Canada</option>
+            <option>United Kingdom</option>
+            <option>Germany</option>
+            <option>France</option>
+            <option>Italy</option>
+            <option>Spain</option>
+            <option>Netherlands</option>
+            <option>United Arab Emirates</option>
+            <option>Saudi Arabia</option>
+            <option>Singapore</option>
+            <option>Malaysia</option>
+            <option>Indonesia</option>
+            <option>Thailand</option>
+            <option>Vietnam</option>
+            <option>Philippines</option>
+            <option>Japan</option>
+            <option>Australia</option>
+            <option>Brazil</option>
+            <option>Mexico</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="brand">Brand name <span class="opt">(or "not yet named")</span></label>
+          <input type="text" id="brand" name="brand" placeholder="e.g. Atelier Noir — or leave blank" />
+        </div>
+
+        <!-- Row 3: Category -->
+        <div class="field field-full">
+          <label for="category">Product category <span class="req">*</span></label>
+          <select id="category" name="category" required>
+            <option value="">What are you making?</option>
+            <option>Skincare — serum, cream, cleanser, mask</option>
+            <option>Color cosmetics — lip, base, eye</option>
+            <option>Suncare — SPF, after-sun</option>
+            <option>Haircare — shampoo, treatment, styling</option>
+            <option>Body care — lotion, wash, scrub</option>
+            <option>Multiple categories</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+
+        <!-- Row 4: Timeline + Quantity -->
+        <div class="field">
+          <label for="timeline">Target launch timeline <span class="req">*</span></label>
+          <select id="timeline" name="timeline" required>
+            <option value="">When do you want to launch?</option>
+            <option>Within 3 months — urgent</option>
+            <option>3 to 6 months</option>
+            <option>6 to 12 months</option>
+            <option>12+ months — exploring</option>
+            <option>No fixed timeline</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="quantity">Estimated order quantity <span class="req">*</span></label>
+          <select id="quantity" name="quantity" required>
+            <option value="">Per SKU, roughly</option>
+            <option>Under 1,000 units</option>
+            <option>1,000 – 3,000 units</option>
+            <option>3,000 – 10,000 units</option>
+            <option>10,000+ units</option>
+            <option>Not sure</option>
+          </select>
+        </div>
+
+        <!-- Row 5: Project details -->
+        <div class="field field-full">
+          <label for="details">Tell us about your project <span class="req">*</span></label>
+          <textarea id="details" name="details" rows="6" required placeholder="Your brand story, who you're making this for, what you want the product to feel like, and anything we should know about your market. The more specific, the better we can help."></textarea>
+          <div class="char-hint">Ideal: 3 – 6 sentences.</div>
+        </div>
+      </div>
+
+      <div class="form-footer">
+        <p class="privacy-note">
+          We keep every brief confidential. Your project details stay between you and us — never shared with factories until you approve a match.
+        </p>
+        <button type="submit" class="btn-submit">
+          Send my brief
+        </button>
+      </div>
+    </form>
+
+    <!-- Success state -->
+    <div class="brief-success" id="briefSuccess">
+      <div class="success-mark">
+        <svg viewBox="0 0 80 80" width="80" height="80">
+          <circle cx="40" cy="40" r="38" fill="none" stroke="#b5562c" stroke-width="1.5"/>
+          <path d="M 24 42 L 36 52 L 56 30" fill="none" stroke="#b5562c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h3 class="display">Thank you, <span class="italic-accent" id="successName">friend</span>.</h3>
+      <p>Your brief is in. We'll read it carefully and reply within two business days — from a real human, in Seoul. In the meantime, you'll receive a confirmation in your inbox.</p>
+      <p class="success-aside">Questions before then? Write us at <a href="mailto:hello@hanokbeautypartners.com">hello@hanokbeautypartners.com</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-inner">
+    <div>© 2026 Hanok Beauty Partners · Based in Seoul, Korea</div>
+    <ul class="footer-links">
+      <li><a href="#approach">Approach</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#brief">Submit a Brief</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.parentElement;
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // Brief form handler
+  const briefForm = document.getElementById('briefForm');
+  const briefSuccess = document.getElementById('briefSuccess');
+  const successName = document.getElementById('successName');
+
+  briefForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    // Simple validation
+    const requiredFields = briefForm.querySelectorAll('[required]');
+    let hasError = false;
+    requiredFields.forEach(field => {
+      field.classList.remove('error');
+      if (!field.value.trim()) {
+        field.classList.add('error');
+        hasError = true;
+      }
+    });
+
+    // Email format check
+    const emailField = document.getElementById('email');
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (emailField.value && !emailPattern.test(emailField.value)) {
+      emailField.classList.add('error');
+      hasError = true;
+    }
+
+    if (hasError) {
+      const firstError = briefForm.querySelector('.error');
+      if (firstError) firstError.focus();
+      return;
+    }
+
+    // Collect data (in production, POST to your backend / Formspree / Netlify Forms)
+    const formData = new FormData(briefForm);
+    const data = Object.fromEntries(formData);
+    console.log('Brief submitted:', data);
+
+    // Disable submit, show success
+    const submitBtn = briefForm.querySelector('.btn-submit');
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending...';
+
+    // Simulate submission delay
+    await new Promise(r => setTimeout(r, 600));
+
+    // Personalize & show success
+    const firstName = (data.name || 'friend').trim().split(' ')[0];
+    successName.textContent = firstName;
+    briefForm.style.display = 'none';
+    briefSuccess.classList.add('visible');
+
+    // Scroll to success message
+    briefSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+
+  // Clear error on input
+  briefForm.querySelectorAll('input, select, textarea').forEach(field => {
+    field.addEventListener('input', () => field.classList.remove('error'));
+    field.addEventListener('change', () => field.classList.remove('error'));
+  });
+</script>
+
+</body>
+</html>
